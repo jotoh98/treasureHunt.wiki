@@ -1,6 +1,6 @@
 Welcome to the treasureHunt wiki!
 
-Referenced Papers (Treasure Hunters only)
+# Referenced Papers (Treasure Hunters only)
 
 [Deterministic Treasure Hunt in the Plane with Angular Hints](https://hal.sorbonne-universite.fr/hal-01970990/document)
 
